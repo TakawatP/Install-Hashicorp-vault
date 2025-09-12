@@ -76,6 +76,10 @@ listener "tcp" {
 
 ```
 systemctl restart vault
+export VAULT_ADDR='http://127.0.0.1:8200'
+vault login <root_token>
+vault kv list <namespace> 
+vault kv get <namespace>/<name>
 ```
 
 Ref: https://medium.com/@achatterjee.82/how-to-install-hashicorp-vault-on-ubuntu-a28740a7e88b
